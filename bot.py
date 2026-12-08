@@ -129,8 +129,7 @@ def extract_safe_snippet(article_url):
         txt = p.get_text(" ", strip=True)
         if len(txt) > 65 and re.search(LANG_PATTERN, txt):
             if not any(j in txt.lower() for j in junk_phrases):
-                # Extract only a short 2-line fair-use snippet (max 220 characters)
-                snippet = txt[:220].rsplit(" ", 1) + "..."
+                snippet = txt[:220].rsplit(" ", 1)[0] + "..."
                 break
 
     return title, snippet
