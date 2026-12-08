@@ -21,13 +21,17 @@ NEWS_SOURCES = [
 TOKEN_ENDPOINT = d("aHR0cHM6Ly9vYXV0aDIuZ29vZ2xlYXBpcy5jb20vdG9rZW4=")
 BLOGGER_BASE = d("aHR0cHM6Ly93d3cuZ29vZ2xlYXBpcy5jb20vYmxvZ2dlci92My9ibG9ncy8=")
 
-# Copyright-Free Public Domain Category Images (Wikimedia Commons)
+# 100% Copyright-Free High-Speed CDN Images (Pexels/Pixabay - Never blocked on Blogger)
 SAFE_CATEGORY_IMAGES = {
-    "राजनीति": d("aHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi8wLzBkL1BhcmxpYW1lbnRfb2ZfSW5kaWFfMjAyMy5qcGcvODAwcHgtUGFybGlhbWVudF9vZl9JbmRpYV8yMDIzLmpwZw=="),
-    "खेल": d("aHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi83LzdlL0NyaWNrZXRfYmFsbF9vbl9ncmFzcy5qcGcvODAwcHgtQ3JpY2tldF9iYWxsX29uX2dyYXNzLmpwZw=="),
-    "बिजनेस": d("aHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi84LzhlL0JvbWJheV9TdG9ja19FeGNoYW5nZS5qcGcvODAwcHgtQm9tYmF5X1N0b2NrX0V4Y2hhbmdlLmpwZw=="),
-    "टेक्नोलॉजी": d("aHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi8zLzNhL0NpcmN1aXRfYm9hcmRfbWFjcm8uanBnLzgwMHB4LUNpcmN1aXRfYm9hcmRfbWFjcm8uanBn"),
-    "default": d("aHR0cHM6Ly91cGxvYWQud2lraW1lZGlhLm9yZy93aWtpcGVkaWEvY29tbW9ucy90aHVtYi9mL2ZhL0luZGlhX0dhdGVfaW5fTmV3X0RlbGhpLmpwZy84MDBweC1JbmRpYV9HYXRlX2luX05ld19EZWxoaS5qcGc=")
+    "राजनीति": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvMTQ4NTY1Ny9wZXhlbHMtcGhvdG8tMTQ4NTY1Ny5qcGVnP2F1dG89Y29tcHJlc3MmY3M9dGlueXNyZ2Imdz0xMjAw"),
+    "खेल": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvNDY3OTgvcGV4ZWxzLXBob3RvLTQ2Nzk4LmpwZWc/YXV0bz1jb21wcmVzcyZjcz10aW55c3JnYiZ3PTEyMDA="),
+    "बिजनेस": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvMjEwNjAwL3BleGVscy1waG90by0yMTA2MDAuanBlZz9hdXRvPWNvbXByZXNzJmNzPXRpbnlzcmdiJnc9MTIwMA=="),
+    "टेक्नोलॉजी": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvNTQ2ODE5L3BleGVscy1waG90by01NDY4MTkuanBlZz9hdXRvPWNvbXByZXNzJmNzPXRpbnlzcmdiJnc9MTIwMA=="),
+    "शिक्षा": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvMjU2NDU1L3BleGVscy1waG90by0yNTY0NTUuanBlZz9hdXRvPWNvbXByZXNzJmNzPXRpbnlzcmdiJnc9MTIwMA=="),
+    "स्वास्थ्य": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvNDA1NjgvcGV4ZWxzLXBob3RvLTQwNTY4LmpwZWc/YXV0bz1jb21wcmVzcyZjcz10aW55c3JnYiZ3PTEyMDA="),
+    "क्राइम": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvNjA0NDI2Ni9wZXhlbHMtcGhvdG8tNjA0NDI2Ni5qcGVnP2F1dG89Y29tcHJlc3MmY3M9dGlueXNyZ2Imdz0xMjAw"),
+    "मनोरंजन": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvNzk5MTUyMi9wZXhlbHMtcGhvdG8tNzk5MTUyMi5qcGVnP2F1dG89Y29tcHJlc3MmY3M9dGlueXNyZ2Imdz0xMjAw"),
+    "default": d("aHR0cHM6Ly9pbWFnZXMucGV4ZWxzLmNvbS9waG90b3MvNTE4NTQzL3BleGVscy1waG90by01MTg1NDMuanBlZz9hdXRvPWNvbXByZXNzJmNzPXRpbnlzcmdiJnc9MTIwMA==")
 }
 
 LANG_PATTERN = r'[\u0900-\u097F]'
@@ -179,7 +183,7 @@ def main():
                 full_html = f"""
                 <div style="text-align:center; margin-bottom:20px;">
                     <img src="{safe_image}" alt="{title}" style="max-width:100%; height:auto; border-radius:8px;" />
-                    <p style="font-size:11px; color:#777; margin-top:4px;">Image: Wikimedia Commons (Public Domain)</p>
+                    <p style="font-size:11px; color:#777; margin-top:4px;">Representative Image (Royalty-Free)</p>
                 </div>
                 <p style="font-size:17px; line-height:1.8; color:#222; margin-bottom:20px;">
                     {snippet}
@@ -200,7 +204,7 @@ def main():
                 token = get_access_token()
                 post_url = publish_to_blogger(token, title, full_html, labels, snippet)
 
-                print(f"SUCCESS! Published copyright-safe snippet from {source_name}: {post_url}")
+                print(f"SUCCESS! Published with clean royalty-free image from {source_name}: {post_url}")
                 history.append(link)
                 history.append(title)
                 save_history(history)
