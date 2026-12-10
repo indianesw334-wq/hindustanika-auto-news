@@ -4,7 +4,7 @@ name: Hindustanika Auto Hindi News
 on:
   schedule:
     # Runs automatically every 1 hour
-    - cron: '0 * * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
